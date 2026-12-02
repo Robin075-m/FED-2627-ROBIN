@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="Robin">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>PocketGames | Pokémon kaarten, boosters &amp; meer</title>
+
+	<link href="styles/style.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+
+<body>
+
+	<!-- ========== HEADER ========== -->
+	<header>
+
+		<!-- USP-balk bovenaan -->
+		<aside aria-label="Voordelen">
+			<ul>
+				<li>Voor 22:00 besteld, morgen in huis</li>
+				<li>Gratis verzending vanaf €50</li>
+				<li>100% originele producten</li>
+			</ul>
+		</aside>
+
+		<a href="index.html">
+			<img src="images/logo.svg" alt="PocketGames logo">
+		</a>
+
+		<!-- Zoekbalk -->
+		<search>
+			<form action="#" method="get">
+				<label for="zoeken">Zoeken</label>
+				<input type="search" id="zoeken" name="q" placeholder="Zoek op set, kaart of product...">
+				<button type="submit">Zoek</button>
+			</form>
+		</search>
+
+		<!-- Account en winkelwagen -->
+		<nav aria-label="Account">
+			<ul>
+				<li><a href="#">Inloggen</a></li>
+				<li><a href="#">Verlanglijst</a></li>
+				<li><a href="#">Winkelwagen (0)</a></li>
+			</ul>
+		</nav>
+
+		<!-- Hoofdmenu -->
+		<nav aria-label="Hoofdmenu">
+			<button type="button" aria-label="Menu openen">Menu</button>
+			<ul>
+				<li><a href="#">Booster Boxes</a></li>
+				<li><a href="#">Elite Trainer Boxes</a></li>
+				<li><a href="#">Booster Packs</a></li>
+				<li><a href="#">Collections</a></li>
+				<li><a href="#">Losse kaarten</a></li>
+				<li><a href="#">Accessoires</a></li>
+				<li><a href="#">Pre-orders</a></li>
+				<li><a href="#">Sale</a></li>
+			</ul>
+		</nav>
+
+	</header>
+
+
+	<!-- ========== MAIN ========== -->
+	<main>
+
+		<!-- Hero / grote banner -->
+		<section aria-labelledby="hero-titel">
+			<h1 id="hero-titel">De nieuwste Pokémon set is binnen!</h1>
+			<p>Shop nu booster boxes, ETB's en booster packs van de nieuwste uitbreiding.</p>
+			<a href="#">Bekijk de set</a>
+			<img src="images/hero.jpg" alt="Booster boxes van de nieuwste Pokémon set">
+		</section>
+
+
+		<!-- Categorieën -->
+		<section aria-labelledby="categorieen-titel">
+			<h2 id="categorieen-titel">Shop per categorie</h2>
+
+			<article>
+				<a href="#">
+					<img src="images/cat-booster-box.jpg" alt="">
+					<h3>Booster Boxes</h3>
+				</a>
+			</article>
+
+			<article>
+				<a href="#">
+					<img src="images/cat-etb.jpg" alt="">
+					<h3>Elite Trainer Boxes</h3>
+				</a>
+			</article>
+
+			<article>
+				<a href="#">
+					<img src="images/cat-booster-pack.jpg" alt="">
+					<h3>Booster Packs</h3>
+				</a>
+			</article>
+
+			<article>
+				<a href="#">
+					<img src="images/cat-accessoires.jpg" alt="">
+					<h3>Accessoires</h3>
+				</a>
+			</article>
+		</section>
+
+
+		<!-- Nieuw binnen (productlijst) -->
+		<section aria-labelledby="nieuw-titel">
+			<header>
+				<h2 id="nieuw-titel">Nieuw binnen</h2>
+				<a href="#">Bekijk alles</a>
+			</header>
+
+			<article>
+				<a href="product.html">
+					<img src="images/product-1.jpg" alt="Booster box">
+					<h3>Pokémon TCG Booster Box</h3>
+				</a>
+				<p>Nieuw</p>
+				<p><data value="159.95">€159,95</data></p>
+				<p>Op voorraad</p>
+				<button type="button">In winkelwagen</button>
+			</article>
+
+			<article>
+				<a href="product.html">
+					<img src="images/product-2.jpg" alt="Elite Trainer Box">
+					<h3>Pokémon TCG Elite Trainer Box</h3>
+				</a>
+				<p>Nieuw</p>
+				<p><data value="54.95">€54,95</data></p>
+				<p>Op voorraad</p>
+				<button type="button">In winkelwagen</button>
+			</article>
+
+			<article>
+				<a href="product.html">
+					<img src="images/product-3.jpg" alt="Booster bundle">
+					<h3>Pokémon TCG Booster Bundle</h3>
+				</a>
+				<p>Nieuw</p>
+				<p><data value="32.95">€32,95</data></p>
+				<p>Bijna uitverkocht</p>
+				<button type="button">In winkelwagen</button>
+			</article>
+
+			<article>
+				<a href="product.html">
+					<img src="images/product-4.jpg" alt="Booster pack">
+					<h3>Pokémon TCG Booster Pack</h3>
+				</a>
+				<p>Nieuw</p>
+				<p><data value="5.49">€5,49</data></p>
+				<p>Op voorraad</p>
+				<button type="button">In winkelwagen</button>
+			</article>
+		</section>
+
+
+		<!-- Pre-orders (productlijst) -->
+		<section aria-labelledby="preorder-titel">
+			<header>
+				<h2 id="preorder-titel">Pre-orders</h2>
+				<a href="#">Bekijk alle pre-orders</a>
+			</header>
+
+			<article>
+				<a href="product.html">
+					<img src="images/preorder-1.jpg" alt="Booster box pre-order">
+					<h3>Pokémon TCG Booster Box (pre-order)</h3>
+				</a>
+				<p>Verwacht op <time datetime="2027-01-23">23 januari 2027</time></p>
+				<p><data value="164.95">€164,95</data></p>
+				<button type="button">Pre-order</button>
+			</article>
+
+			<article>
+				<a href="product.html">
+					<img src="images/preorder-2.jpg" alt="Elite Trainer Box pre-order">
+					<h3>Pokémon TCG Elite Trainer Box (pre-order)</h3>
+				</a>
+				<p>Verwacht op <time datetime="2027-01-23">23 januari 2027</time></p>
+				<p><data value="56.95">€56,95</data></p>
+				<button type="button">Pre-order</button>
+			</article>
+
+			<article>
+				<a href="product.html">
+					<img src="images/preorder-3.jpg" alt="Premium collection pre-order">
+					<h3>Pokémon TCG Premium Collection (pre-order)</h3>
+				</a>
+				<p>Verwacht op <time datetime="2027-02-13">13 februari 2027</time></p>
+				<p><data value="49.95">€49,95</data></p>
+				<button type="button">Pre-order</button>
+			</article>
+		</section>
+
+
+		<!-- Over ons -->
+		<section aria-labelledby="over-titel">
+			<h2 id="over-titel">Over PocketGames</h2>
+			<p>Bij PocketGames draait alles om Pokémon. Wat begon als een kleine groep vrienden met een passie voor verzamelen, is uitgegroeid tot een webshop voor verzamelaars en spelers.</p>
+			<a href="#">Lees meer over ons</a>
+			<img src="images/over-ons.jpg" alt="Pokémon kaarten op tafel">
+		</section>
+
+
+		<!-- Reviews -->
+		<section aria-labelledby="reviews-titel">
+			<header>
+				<h2 id="reviews-titel">Wat klanten zeggen</h2>
+				<p>Gemiddeld <data value="4.2">4,2</data> uit 5 op Trustpilot</p>
+			</header>
+
+			<article>
+				<h3>Snel geleverd!</h3>
+				<p>Vandaag besteld, morgen binnen. Alles netjes verpakt.</p>
+				<footer>
+					<p>Jan &middot; <time datetime="2026-11-20">20 november 2026</time></p>
+				</footer>
+			</article>
+
+			<article>
+				<h3>Top service</h3>
+				<p>Vraag over een pre-order werd snel en vriendelijk beantwoord.</p>
+				<footer>
+					<p>Sanne &middot; <time datetime="2026-11-14">14 november 2026</time></p>
+				</footer>
+			</article>
+
+			<article>
+				<h3>Aanrader voor verzamelaars</h3>
+				<p>Goede prijzen en altijd de nieuwste sets op voorraad.</p>
+				<footer>
+					<p>Mehmet &middot; <time datetime="2026-11-02">2 november 2026</time></p>
+				</footer>
+			</article>
+		</section>
+
+
+		<!-- Nieuwsbrief -->
+		<section aria-labelledby="nieuwsbrief-titel">
+			<h2 id="nieuwsbrief-titel">Mis geen nieuwe release</h2>
+			<p>Schrijf je in en hoor als eerste wanneer pre-orders openen.</p>
+			<form action="#" method="post">
+				<label for="email">E-mailadres</label>
+				<input type="email" id="email" name="email" placeholder="jouw@email.nl" required>
+				<button type="submit">Inschrijven</button>
+			</form>
+		</section>
+
+	</main>
+
+
+	<!-- ========== FOOTER ========== -->
+	<footer>
+
+		<section aria-labelledby="footer-klantenservice">
+			<h2 id="footer-klantenservice">Klantenservice</h2>
+			<ul>
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">Verzenden &amp; levering</a></li>
+				<li><a href="#">Retourneren</a></li>
+				<li><a href="#">Veelgestelde vragen</a></li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="footer-shop">
+			<h2 id="footer-shop">Shop</h2>
+			<ul>
+				<li><a href="#">Booster Boxes</a></li>
+				<li><a href="#">Elite Trainer Boxes</a></li>
+				<li><a href="#">Pre-orders</a></li>
+				<li><a href="#">Sale</a></li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="footer-over">
+			<h2 id="footer-over">PocketGames</h2>
+			<ul>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">Algemene voorwaarden</a></li>
+				<li><a href="#">Privacybeleid</a></li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="footer-volg">
+			<h2 id="footer-volg">Volg ons</h2>
+			<ul>
+				<li><a href="#">Instagram</a></li>
+				<li><a href="#">TikTok</a></li>
+				<li><a href="#">YouTube</a></li>
+			</ul>
+		</section>
+
+		<section aria-label="Betaalmethoden">
+			<ul>
+				<li><img src="images/ideal.svg" alt="iDEAL"></li>
+				<li><img src="images/paypal.svg" alt="PayPal"></li>
+				<li><img src="images/visa.svg" alt="Visa"></li>
+				<li><img src="images/mastercard.svg" alt="Mastercard"></li>
+			</ul>
+		</section>
+
+		<p><small>&copy; 2026 PocketGames.nl</small></p>
+
+	</footer>
+
+	<script defer src="scripts/script.js"></script>
+</body>
+
+</html>
