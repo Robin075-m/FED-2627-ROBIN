@@ -71,7 +71,7 @@ button {
 }
 
 header {
-  position: sticky; /* header blijft in beeld bij het scrollen */
+  position: sticky;
   top: 0;
   display: flex;
   justify-content: space-between;
