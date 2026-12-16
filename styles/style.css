@@ -1,31 +1,205 @@
-/**************/
-/* CSS REMEDY */
-/**************/
-*, *::after, *::before {
-  box-sizing:border-box;  
-}
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap");
 
-
-
-
-
-
-/*********************/
-/* CUSTOM PROPERTIES */
-/*********************/
+/* Kleuren */
 :root {
-	/* startje */
-	--color-text:#111;
-	--color-background:#eee;
+  --kleur-tekst: #1a1a1a;
+  --kleur-tekst-licht: #6b6b6b;
+  --kleur-achtergrond: #ffffff;
+  --kleur-vlak: #f8f8f8;
+  --kleur-lijn: #e0e0e0;
+  --kleur-donker: #1a1a1a;
+  --kleur-accent: #dcff00;
+  --kleur-roze: #f5ccec;
+  --kleur-paars: #4a3cc4;
+  --kleur-nacht: #1b1a2b;
+  --kleur-mint: #cdf3ee;
+  --kleur-grijs: #d6d6d6;
 }
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+body {
+  font-family: "Manrope", sans-serif;
+  line-height: 1.5;
+  color: var(--kleur-tekst);
+  background-color: var(--kleur-achtergrond);
+}
 
+h1 {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: 3rem;
+  line-height: 1.2;
+}
 
+h2 {
+  font-size: 1.125rem;
+}
 
-/****************/
-/* JOUW STYLING */
-/****************/
+ul, ol {
+  list-style: none;
+}
 
-/* jouw code */
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  padding: 1em 2em;
+  border: none;
+  border-radius: 5rem;
+  background-color: var(--kleur-donker);
+  color: var(--kleur-achtergrond);
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+header {
+  position: sticky; /* header blijft in beeld bij het scrollen */
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--kleur-achtergrond);
+  z-index: 10;
+}
+
+header a {
+  display: flex;
+}
+
+header > a img {
+  width: 3.75rem;
+}
+
+header ul {
+  display: flex;
+  gap: 1rem;
+}
+
+header li img {
+  width: 1.5rem;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2.5rem 1rem;
+  border-radius: 1rem 1rem 0 0;
+  background-color: var(--kleur-donker);
+  color: var(--kleur-achtergrond);
+}
+
+footer form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 2.5rem 1rem;
+  border-radius: 1rem;
+  background-color: var(--kleur-accent);
+  color: var(--kleur-tekst);
+}
+
+footer form h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+footer label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+footer input[type="email"] {
+  width: 100%;
+  padding: 0.5rem 0;
+  border: none;
+  border-bottom: 2px solid var(--kleur-donker);
+  background-color: transparent;
+  font: inherit;
+}
+
+footer input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+footer nav {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+footer nav h2 {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--kleur-tekst-licht);
+  color: var(--kleur-accent);
+}
+
+footer nav h3 {
+  margin-top: 1.25rem;
+  font-size: 1rem;
+}
+
+footer nav li {
+  margin-top: 0.75rem;
+  color: var(--kleur-grijs);
+  font-size: 0.875rem;
+}
+
+footer > img {
+  align-self: center;
+  width: 22rem;
+}
+
+footer > ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  text-decoration: underline;
+}
+
+@media (min-width: 56em) {
+  h1 {
+    font-size: 4rem;
+  }
+
+  header {
+    padding: 1.25rem 3rem;
+  }
+
+  footer {
+    padding: 2.5rem 1.5rem;
+  }
+
+  footer form {
+    padding: 3rem;
+  }
+
+  footer nav {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  }
+}
